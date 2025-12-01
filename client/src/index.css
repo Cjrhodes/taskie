@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(150, 30%, 98%);
+  --foreground: hsl(161, 88%, 14%);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: hsl(161, 88%, 14%);
+  --popover: hsl(0, 0%, 100%);
+  --popover-foreground: hsl(161, 88%, 14%);
+  --primary: hsl(102, 51%, 54%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(67, 66%, 57%);
+  --secondary-foreground: hsl(161, 88%, 14%);
+  --muted: hsl(150, 30%, 96%);
+  --muted-foreground: hsl(149, 30%, 40%);
+  --accent: hsl(173, 94%, 35%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(150, 25%, 90%);
+  --input: hsl(150, 25%, 90%);
+  --ring: hsl(102, 51%, 54%);
+  --chart-1: hsl(102, 51%, 54%);
+  --chart-2: hsl(149, 67%, 33%);
+  --chart-3: hsl(67, 66%, 57%);
+  --chart-4: hsl(173, 94%, 35%);
+  --chart-5: hsl(161, 88%, 14%);
+  --sidebar: hsl(150, 30%, 97%);
+  --sidebar-foreground: hsl(161, 88%, 14%);
+  --sidebar-primary: hsl(102, 51%, 54%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(150, 40%, 92%);
+  --sidebar-accent-foreground: hsl(149, 67%, 33%);
+  --sidebar-border: hsl(150, 25%, 88%);
+  --sidebar-ring: hsl(102, 51%, 54%);
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 12px;
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 2px 4px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 4px 6px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 8px 10px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(161, 88%, 5%);
+  --foreground: hsl(150, 30%, 90%);
+  --card: hsl(161, 50%, 8%);
+  --card-foreground: hsl(150, 30%, 85%);
+  --popover: hsl(161, 88%, 5%);
+  --popover-foreground: hsl(150, 30%, 90%);
+  --primary: hsl(102, 51%, 54%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(67, 66%, 57%);
+  --secondary-foreground: hsl(161, 88%, 14%);
+  --muted: hsl(161, 40%, 12%);
+  --muted-foreground: hsl(150, 20%, 60%);
+  --accent: hsl(173, 94%, 35%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --destructive: hsl(356.3033, 90.5579%, 54.3137%);
+  --destructive-foreground: hsl(0, 0%, 100%);
+  --border: hsl(161, 40%, 18%);
+  --input: hsl(161, 50%, 20%);
+  --ring: hsl(102, 51%, 54%);
+  --sidebar: hsl(161, 50%, 8%);
+  --sidebar-foreground: hsl(150, 30%, 85%);
+  --sidebar-primary: hsl(102, 51%, 54%);
+  --sidebar-primary-foreground: hsl(0, 0%, 100%);
+  --sidebar-accent: hsl(161, 40%, 15%);
+  --sidebar-accent-foreground: hsl(102, 51%, 54%);
+  --sidebar-border: hsl(161, 40%, 18%);
+  --sidebar-ring: hsl(102, 51%, 54%);
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: Menlo, monospace;
+  --radius: 12px;
+  --shadow-2xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-xs: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-sm: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 1px 2px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-md: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 2px 4px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-lg: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 4px 6px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00), 0px 8px 10px -1px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+  --shadow-2xl: 0px 2px 0px 0px hsl(202.8169, 89.1213%, 53.1373% / 0.00);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+}
+
+/* Custom styles for gamified elements */
+.gradient-bg {
+  background: linear-gradient(135deg, hsl(102, 51%, 54%) 0%, hsl(173, 94%, 35%) 100%);
+}
+
+.badge-glow {
+  box-shadow: 0 0 20px rgba(116, 197, 80, 0.4);
+}
+
+.chore-card {
+  transition: all 0.2s ease;
+}
+
+.chore-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.progress-animation {
+  animation: progress-fill 1s ease-out;
+}
+
+@keyframes progress-fill {
+  from { 
+    width: 0%; 
+  }
+}
+
+.bounce-in {
+  animation: bounce-in 0.6s ease-out;
+}
+
+@keyframes bounce-in {
+  0% { 
+    transform: scale(0.3); 
+    opacity: 0; 
+  }
+  50% { 
+    transform: scale(1.05); 
+  }
+  70% { 
+    transform: scale(0.9); 
+  }
+  100% { 
+    transform: scale(1); 
+    opacity: 1; 
+  }
+}
+
+/* Responsive Layout Classes */
+.responsive-container {
+  @apply w-full mx-auto px-4;
+  @apply sm:px-6;
+  @apply md:max-w-2xl md:px-8;
+  @apply lg:max-w-4xl lg:px-12;
+  @apply xl:max-w-6xl xl:px-16;
+}
+
+.responsive-grid {
+  @apply grid grid-cols-1 gap-4;
+  @apply md:grid-cols-2 md:gap-6;
+  @apply lg:grid-cols-3 lg:gap-8;
+}
+
+.responsive-section {
+  @apply py-6;
+  @apply md:py-8;
+  @apply lg:py-10;
+}
+
+/* Mobile-first component spacing */
+.mobile-card {
+  @apply p-4 rounded-xl;
+  @apply md:p-6;
+  @apply lg:p-8;
+}
+
+/* Desktop dashboard layout */
+.desktop-dashboard {
+  @apply lg:grid lg:grid-cols-3 lg:gap-8;
+}
+
+.desktop-main-content {
+  @apply lg:col-span-2;
+}
+
+.desktop-sidebar {
+  @apply lg:col-span-1;
+}
+
+/* Sticky header spacing fix */
+.header-spacing {
+  @apply pt-4 md:pt-6;
+}
+
+/* Prevent content from hiding behind sticky header */
+.scroll-margin-header {
+  scroll-margin-top: 70px;
+}
+
+/* Add proper spacing for sticky header */
+.sticky-header-space {
+  padding-top: 70px;
+}
+
+/* Hide scrollbar while maintaining scroll functionality */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
